@@ -1,9 +1,9 @@
 # Valparaiso-Parish
-Valparaíso (Cabecera parroquial) 
+# Valparaíso (Cabecera parroquial) 
 
-·       Historia
+# ·       Historia
 
-La actual parroquia Valparaíso, ubicada en el cantón Guano, provincia de Chimborazo, antiguamente era conocida como Muelañag, nombre que proviene de una quebrada del sector. En 1938 se constituyó como comunidad jurídica y tuvo como primer presidente al señor Camilo Rodríguez.
+# La actual parroquia Valparaíso, ubicada en el cantón Guano, provincia de Chimborazo, antiguamente era conocida como Muelañag, nombre que proviene de una quebrada del sector. En 1938 se constituyó como comunidad jurídica y tuvo como primer presidente al señor Camilo Rodríguez.
 Uno de sus primeros avances fue la creación de la escuela República del Uruguay en 1929, gracias a las gestiones de Mariano Villacrés, quien impulsó la educación de los niños de la localidad.
 El 24 de mayo de 1970, por iniciativa del doctor Manuel Rodríguez y durante la presidencia del Cabildo de Gerardo Hidalgo, se propuso cambiar el nombre de Muelañag por Valparaíso, debido al potencial de sus tierras para el cultivo de árboles frutales. La propuesta fue aceptada por la comunidad.
 La historia de esta población también está marcada por las luchas campesinas por el acceso a la tierra. Con la intervención del antiguo IERAC, las cinco haciendas existentes en el territorio fueron divididas, permitiendo que varias familias adquirieran terrenos propios.
